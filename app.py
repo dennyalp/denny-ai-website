@@ -33,9 +33,9 @@ SITE = {
     "tagline": "Turning environmental and operational data into practical machine learning solutions.",
     "location": "Denver, Colorado",
     # Add real profile URLs when ready, e.g. "https://www.linkedin.com/in/..."
-    "linkedin": "",
-    "github": "",
-    "email": "",
+    "linkedin": "https://www.linkedin.com/in/denny-alappattu/",
+    "github": "https://github.com/dennyalp",
+    "email": "dennyalp@gmail.com",
 }
 
 NAV_ITEMS = {
